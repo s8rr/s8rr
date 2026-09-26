@@ -52,6 +52,8 @@ Open Source all the way.
   <img src="https://skillicons.dev/icons?i=cs" height="40" alt="c# logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=cloudflare" height="40" alt="c logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=grafana" height="40" alt="c logo"  />
   
   
 </div>
