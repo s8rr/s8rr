@@ -75,3 +75,4 @@ Open Source all the way.
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=s8rr&theme=tokyonight&hide_border=true" alt="GitHub Streak" /></a>
 </div>
 
+[![@s8rr's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=s8rr&theme=0)](https://git-wrapped.com/2026/s8rr)
